@@ -1,0 +1,11 @@
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.vs/
+*.suo
+
+# Local app settings / secrets
+secrets.json

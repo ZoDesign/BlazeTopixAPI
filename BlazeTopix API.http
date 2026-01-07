@@ -1,0 +1,6 @@
+@BlazeTopix_API_HostAddress = http://localhost:5223
+
+GET {{BlazeTopix_API_HostAddress}}/
+Accept: application/json
+
+###
