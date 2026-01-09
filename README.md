@@ -1,6 +1,7 @@
-# BlazeTopix API
+# Event Management API
 
-BlazeTopix API is a **.NET Web API** built for managing community-driven events, subscribers, and automated email notifications for the **BlazeTopix Foundation**.
+This Event Management API is a **.NET Web API** designed to manage events and subscribers within a real-world organisational context.
+It was originally created for a charity foundation use case, but is structured in a domain-neutral way to demonstrate scalable backend architecture and business logic.
 
 This backend handles:
 
@@ -172,8 +173,7 @@ Unauthorized commercial use, redistribution, or modification is not permitted.
 
 ## ✨ Author
 
-**BlazeTopix Foundation**
-Backend developed by myself (ZoDesign) using ASP.NET Core
+Backend developed by myself (ZoDesign) using ASP.NET Core API
 
 ---
 
